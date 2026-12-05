@@ -1,0 +1,22 @@
+{
+  "campaign_id": 342,
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-05T14:00:37.057Z",
+      "hash": "8897c057e73e540e95af1ed8c5fe6b21c9830598481b81cc95ce2fb642baa48b",
+      "wallets": [
+        {
+          "type": "LINK",
+          "address": "0x66458d0B66f3907BcDE710e79A2278d419Bb4aA6"
+        },
+        {
+          "type": "ETH",
+          "address": "0x66458d0B66f3907BcDE710e79A2278d419Bb4aA6",
+          "network": "Polygon"
+        }
+      ],
+      "commit_url": ""
+    }
+  ]
+}
