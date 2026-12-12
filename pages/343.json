@@ -12,6 +12,20 @@
           "network": "Bitcoin"
         }
       ],
+      "commit_url": "https://github.com/givecryptosite/givecryptoverification/commit/0412b8cf2a3b8e62ed92b1c96342a52103cec1fe"
+    },
+    {
+      "version": 2,
+      "timestamp": "2026-12-12T02:30:58.208Z",
+      "hash": "c663929e19020ee23dcad92bf037ecb426b5515fac0fa720bd2064007b1de6cb",
+      "wallets": [
+        {
+          "type": "BTC",
+          "address": "16dAo8mTNN2DKwDtDedhy7LPcsRSustaBA",
+          "network": "Bitcoin"
+        }
+      ],
+      "previous_hash": "45f6ce6d3272b632d8ae38f6267c0b276f640c44f42ccaf810466b819805d48a",
       "commit_url": ""
     }
   ]
