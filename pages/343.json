@@ -1,0 +1,18 @@
+{
+  "campaign_id": 343,
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-12T02:25:50.328Z",
+      "hash": "45f6ce6d3272b632d8ae38f6267c0b276f640c44f42ccaf810466b819805d48a",
+      "wallets": [
+        {
+          "type": "BTC",
+          "address": "16dAo8mTNN2DKwDtDedhy7LPcsRSustaBA",
+          "network": "Bitcoin"
+        }
+      ],
+      "commit_url": ""
+    }
+  ]
+}
