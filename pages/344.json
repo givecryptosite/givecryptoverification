@@ -1,0 +1,18 @@
+{
+  "campaign_id": 344,
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-26T22:01:16.453Z",
+      "hash": "8ba6dfc8fa15d1722e81d0e9d1f4fabf7f15dd8c8e3a814b434a3110e6e11e84",
+      "wallets": [
+        {
+          "type": "BTC",
+          "address": "bc1qw6z06gvyavxxlxrf5wkd44mqyf8qre0gz85ncc",
+          "network": "Bitcoin"
+        }
+      ],
+      "commit_url": ""
+    }
+  ]
+}
