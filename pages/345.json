@@ -1,0 +1,18 @@
+{
+  "campaign_id": 345,
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-26T23:30:40.609Z",
+      "hash": "b08366c2f1e117170883f6e881600f89563281bec4b0149de75910bfeca9090d",
+      "wallets": [
+        {
+          "type": "ETH",
+          "address": "0xbCecbe0FcdfdEd0dE3bac6840BFB8855A1850eA3",
+          "network": "Ethereum"
+        }
+      ],
+      "commit_url": ""
+    }
+  ]
+}
