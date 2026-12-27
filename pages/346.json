@@ -1,0 +1,18 @@
+{
+  "campaign_id": 346,
+  "versions": [
+    {
+      "version": 1,
+      "timestamp": "2026-12-27T14:03:09.152Z",
+      "hash": "4381e12deda6b0a4238ef0a2c3dbe2772516a16ce8aea4d4e3e352ab984f8c04",
+      "wallets": [
+        {
+          "type": "USDC",
+          "address": "0x610E577b2b47e39A757fE70f6D175765bD5222Bd",
+          "network": "Ethereum"
+        }
+      ],
+      "commit_url": ""
+    }
+  ]
+}
